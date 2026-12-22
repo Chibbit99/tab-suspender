@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Tuck",
+  "version": "1.0.0",
+  "description": "Suspend inactive tabs to save memory, and bring them back in one click.",
+  "permissions": ["tabs", "storage", "alarms", "contextMenus"],
+  "host_permissions": ["<all_urls>"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "Tab Tuck", "default_popup": "popup.html"},
+  "options_page": "options.html"
+}
